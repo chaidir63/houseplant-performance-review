@@ -16,6 +16,7 @@ LINE = (
 def main() -> None:
     assert 1 <= len(LINE) <= 200
     assert LINE.endswith(".")
+    assert "\n" not in LINE
     out_dir = "/output"
     try:
         os.makedirs(out_dir, exist_ok=True)
